@@ -416,8 +416,8 @@
   "behance": "https://www.behance.net/gallery/236506053/Pilsen-Tercer-Tiempo",
   "cover": {
    "src": "/media/pilsen-tercer-tiempo/cover.webp",
-   "w": 808,
-   "h": 632
+   "w": 1600,
+   "h": 1251
   },
   "credits": [
    {
@@ -699,8 +699,8 @@
   "behance": "https://www.behance.net/gallery/221284583/INAVI-Musica-Sostenible",
   "cover": {
    "src": "/media/inavi-musica-sostenible/cover.webp",
-   "w": 1294,
-   "h": 1012
+   "w": 1600,
+   "h": 1251
   },
   "credits": [
    {
@@ -842,8 +842,8 @@
   "behance": "https://www.behance.net/gallery/221279595/Bagno-Company-Conveniencia-Real",
   "cover": {
    "src": "/media/bagno-company-conveniencia-real/cover.webp",
-   "w": 1294,
-   "h": 1012
+   "w": 1600,
+   "h": 1251
   },
   "credits": [
    {
@@ -1111,8 +1111,8 @@
   "behance": "https://www.behance.net/gallery/239629137/Pepsi-70-ANOS-EN-URUGUAY-CON-SED-DE-MAS",
   "cover": {
    "src": "/media/pepsi-70-anos-en-uruguay-con-sed-de-mas/cover.webp",
-   "w": 1264,
-   "h": 988
+   "w": 1600,
+   "h": 1251
   },
   "credits": [
    {
@@ -1205,8 +1205,8 @@
   "behance": "https://www.behance.net/gallery/239046711/Tigo-Paraguay-Se-enciende-nuestra-historia",
   "cover": {
    "src": "/media/tigo-paraguay-se-enciende-nuestra-historia/cover.webp",
-   "w": 1294,
-   "h": 1012
+   "w": 1600,
+   "h": 1251
   },
   "credits": [
    {
@@ -1455,7 +1455,7 @@
  },
  {
   "slug": "falta-de-respeto",
-  "client": null,
+  "client": "ESPN",
   "title": "Falta de Respeto",
   "kind": "Film",
   "year": 2024,
