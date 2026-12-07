@@ -769,7 +769,7 @@ html:not(.js) .career-list li::after {
   position: relative;
   z-index: 1;
   margin-top: calc(var(--radius) * -1);
-  padding: var(--radius) var(--pad) clamp(90px, 12vw, 180px);
+  padding: var(--radius) var(--pad) clamp(70px, 8vw, 120px);
   border-radius: var(--radius) var(--radius) 0 0;
   background: #050505;
 }
@@ -778,61 +778,75 @@ html:not(.js) .career-list li::after {
   border-top: 0;
 }
 
-.education-head {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 22px;
-  padding: clamp(90px, 13vw, 200px) 0 clamp(50px, 7vw, 110px);
-  text-align: center;
+.education-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: clamp(36px, 7vw, 120px);
+  align-items: start;
+  padding-top: clamp(54px, 7vw, 100px);
 }
 
 .education-title {
-  font-size: clamp(40px, 6.2vw, 88px);
-  line-height: 0.9;
+  font-size: clamp(32px, 3.9vw, 56px);
+  line-height: 0.95;
   letter-spacing: -0.05em;
   color: var(--white);
 }
 
-.edu-steps {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(46px, 6vw, 96px);
-  width: min(100%, 980px);
-  margin-inline: auto;
-}
-
-.edu-steps li {
+.edu-list li {
   --focus: 0;
-  text-align: center;
+  padding: 18px 0 20px;
+  border-top: 1px solid color-mix(in srgb, rgba(255, 255, 255, 0.5) calc(var(--focus) * 100%), rgba(255, 255, 255, 0.14));
 }
 
-.edu-steps h3 {
-  position: relative;
-  padding-bottom: clamp(14px, 1.6vw, 24px);
-  border-bottom: 1px solid color-mix(in srgb, rgba(255, 255, 255, 0.5) calc(var(--focus) * 100%), rgba(255, 255, 255, 0.12));
-  font-size: clamp(30px, 6.1vw, 88px);
-  line-height: 0.92;
-  letter-spacing: -0.05em;
-  color: color-mix(in srgb, var(--white) calc(var(--focus) * 100%), var(--g-4));
+.edu-list li:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.edu-steps sup {
+.js .edu-list li.rv {
+  transform: translate3d(-36px, 0, 0);
+}
+
+.js .edu-list li.rv.is-in {
+  transform: none;
+}
+
+.edu-list h3 {
+  font-size: clamp(19px, 1.9vw, 27px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: color-mix(in srgb, var(--white) calc(30% + var(--focus) * 70%), var(--g-3));
+}
+
+.edu-list li.is-lead h3 {
+  font-size: clamp(26px, 3vw, 44px);
+}
+
+.edu-list sup {
   position: relative;
-  top: -2.4em;
-  margin-right: 0.5em;
-  font-size: 12px;
-  letter-spacing: 0;
+  top: -0.9em;
+  margin-right: 0.55em;
+  font: 500 10px/1 var(--mono);
+  letter-spacing: 0.04em;
   color: var(--accent);
 }
 
-.edu-steps p {
-  max-width: 560px;
-  margin: clamp(14px, 1.6vw, 24px) auto 0;
-  font: 400 14px/21px var(--mono);
-  letter-spacing: 0.01em;
+.edu-list p {
+  margin-top: 8px;
+  font: 400 11px/17px var(--mono);
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--g-1) calc(var(--focus) * 100%), var(--g-4));
+  color: color-mix(in srgb, var(--g-1) calc(40% + var(--focus) * 60%), var(--g-3));
+}
+
+.edu-period {
+  white-space: nowrap;
+}
+
+.edu-sep {
+  margin: 0 0.6em;
+  color: var(--g-3);
 }
 
 .edu-now {
@@ -1737,8 +1751,9 @@ html:not(.js) .footer-word span {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .edu-steps sup {
-    top: -1.2em;
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
   }
 
   .about-grid,
