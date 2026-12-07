@@ -61,8 +61,8 @@ export function About({ index, total }: { index: number; total: number }) {
             </h2>
             <Words
               className="about-text"
-              es="Estudié Comunicación en la Udelar y redacción creativa en Brother. Ahora estoy cursando un posgrado en Marketing y Dirección Comercial en ORT. Como redactor creativo en Publicis Ímpetu escribo campañas ATL y BTL para Tigo en Uruguay, Paraguay y Bolivia, y para marcas como Pilsen y Pepsi. Me gusta redactar campañas que le lleguen a la gente."
-              en="I studied Communication at Udelar and creative writing at Brother. I'm currently doing a postgraduate program in Marketing and Commercial Management at ORT. As a creative copywriter at Publicis Ímpetu, I write ATL and BTL campaigns for Tigo in Uruguay, Paraguay and Bolivia, and for brands like Pilsen and Pepsi. I like writing campaigns that reach people."
+              es="Soy Paolo Pérez Ramos, redactor creativo en Publicis Ímpetu. Me gusta la publicidad, pensar ideas, encontrar formas distintas de contar historias y crear campañas que conecten con la gente."
+              en="I'm Paolo Pérez Ramos, a creative copywriter at Publicis Ímpetu. I like advertising, coming up with ideas, finding different ways to tell stories and creating campaigns that connect with people."
             />
             <div className="rv">
               <GhostButton href={profile.linkedin}>LinkedIn</GhostButton>

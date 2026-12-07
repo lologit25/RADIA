@@ -617,7 +617,7 @@ html.js:not(.is-loaded) .ink-film {
 }
 
 .about-text {
-  font-size: clamp(18px, 1.65vw, 24px);
+  font-size: clamp(20px, 1.9vw, 27px);
   line-height: 1.32;
   letter-spacing: -0.02em;
 }
