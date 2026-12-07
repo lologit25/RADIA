@@ -8,13 +8,34 @@ import "./globals.css";
 const sans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
+const SITE_URL = "https://paoloperezramos.netlify.app";
+const TITLE = "Paolo Pérez Ramos — Redactor creativo";
+const DESCRIPTION =
+  "Portafolio de Paolo Pérez Ramos, redactor creativo en Publicis Ímpetu, Montevideo. Campañas para Pepsi, Pilsen, FIAT, Tigo Paraguay e INAVI.";
+
 export const metadata: Metadata = {
+  // Link previews (LinkedIn, WhatsApp, X...) use og.png, the same "paolo" wordmark as the page footer.
+  metadataBase: new URL(SITE_URL),
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Paolo Pérez Ramos",
+    title: TITLE,
+    description: DESCRIPTION,
+    locale: "es_UY",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "paolo" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ["/og.png"],
+  },
   title: {
-    default: "Paolo Pérez Ramos — Redactor creativo",
+    default: TITLE,
     template: "%s — Paolo Pérez Ramos",
   },
-  description:
-    "Portafolio de Paolo Pérez Ramos, redactor creativo en Publicis Ímpetu, Montevideo. Campañas para Pepsi, Pilsen, FIAT, Tigo Paraguay e INAVI.",
+  description: DESCRIPTION,
 };
 
 export const viewport: Viewport = {
