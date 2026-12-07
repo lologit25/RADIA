@@ -61,8 +61,8 @@ export function About({ index, total }: { index: number; total: number }) {
             </h2>
             <Words
               className="about-text"
-              es={`Soy ${profile.name}, redactor creativo. Desde 2024 soy parte del equipo creativo de ${profile.company}. Nos encargamos de la comunicación 360 de Tigo Paraguay y de muchas marcas locales como Pilsen, Pepsi, FIAT e INAVI.`}
-              en={`I'm ${profile.name}, a creative copywriter. Since 2024 I've been part of the creative team at ${profile.company}. We handle 360 communication for Tigo Paraguay and for many local brands like Pilsen, Pepsi, FIAT and INAVI.`}
+              es="Estudié Comunicación en la Udelar y redacción creativa en Brother. Ahora estoy cursando un posgrado en Marketing y Dirección Comercial en ORT. Como redactor creativo en Publicis Ímpetu escribo campañas ATL y BTL para Tigo en Uruguay, Paraguay y Bolivia, y para marcas como Pilsen y Pepsi. Me gusta redactar campañas que le lleguen a la gente."
+              en="I studied Communication at Udelar and creative writing at Brother. I'm currently doing a postgraduate program in Marketing and Commercial Management at ORT. As a creative copywriter at Publicis Ímpetu, I write ATL and BTL campaigns for Tigo in Uruguay, Paraguay and Bolivia, and for brands like Pilsen and Pepsi. I like writing campaigns that reach people."
             />
             <div className="rv">
               <GhostButton href={profile.linkedin}>LinkedIn</GhostButton>
