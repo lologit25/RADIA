@@ -933,7 +933,9 @@ html:not(.js) .career-list li::after {
   height: 100%;
   object-fit: cover;
   filter: grayscale(1);
-  transform: scale(1.1) translate3d(calc(var(--mx, 0) * -3%), calc(var(--my, 0) * -3%), 0);
+  /* Covers carry text and award badges near their edges, so the image is barely
+     enlarged: just enough room for the pointer parallax. */
+  transform: scale(1.02) translate3d(calc(var(--mx, 0) * -1%), calc(var(--my, 0) * -1%), 0);
   transition:
     filter 0.7s var(--ease),
     transform 0.9s var(--ease);
