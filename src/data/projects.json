@@ -1,5 +1,258 @@
 [
  {
+  "slug": "hinchads-albirrojos-tigo-paraguay",
+  "client": "Tigo Paraguay",
+  "title": "HinchADS Albirrojos",
+  "kind": "Campaña digital",
+  "year": 2026,
+  "behance": "https://www.behance.net/gallery/258634729/HinchADS-Albirrojos-Tigo-Paraguay",
+  "cover": {
+   "src": "/media/hinchads-albirrojos-tigo-paraguay/cover.webp",
+   "w": 1800,
+   "h": 1409
+  },
+  "credits": [
+   {
+    "role": "Agencia",
+    "names": "Publicis Ímpetu"
+   },
+   {
+    "role": "Equipo",
+    "names": "Paolo Pérez Ramos, Nicolás Vilche"
+   }
+  ],
+  "awards": [],
+  "blocks": [
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/01.webp",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/02.webp",
+    "w": 1400,
+    "h": 100
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/1247665917?autopause=0&player_id=0&app_id=58479",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/03.webp",
+    "w": 1400,
+    "h": 532
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/04.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/04.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/05.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/05.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/06.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/06.webp",
+      "w": 560,
+      "h": 316
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/07.webp",
+    "w": 1400,
+    "h": 480
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/08.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/08.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/09.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/09.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/10.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/10.webp",
+      "w": 560,
+      "h": 316
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/11.webp",
+    "w": 1400,
+    "h": 720
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/12.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/12.webp",
+      "w": 426,
+      "h": 240
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/13.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/13.webp",
+      "w": 426,
+      "h": 240
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/14.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/14.webp",
+      "w": 426,
+      "h": 240
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/15.webp",
+    "w": 1400,
+    "h": 640
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/16.webp",
+    "w": 1400,
+    "h": 230
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/17.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/17.webp",
+      "w": 560,
+      "h": 434
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/18.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/18.webp",
+      "w": 560,
+      "h": 434
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/19.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/19.webp",
+      "w": 560,
+      "h": 434
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/20.webp",
+    "w": 1400,
+    "h": 566
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/21.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/21.webp",
+      "w": 426,
+      "h": 240
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/22.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/22.webp",
+      "w": 426,
+      "h": 240
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/23.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/23.webp",
+      "w": 426,
+      "h": 240
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/24.webp",
+    "w": 1400,
+    "h": 480
+   },
+   {
+    "type": "grid",
+    "items": [
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/25.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/25.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/26.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/26.webp",
+      "w": 560,
+      "h": 316
+     },
+     {
+      "type": "loop",
+      "src": "/media/hinchads-albirrojos-tigo-paraguay/27.mp4",
+      "poster": "/media/hinchads-albirrojos-tigo-paraguay/27.webp",
+      "w": 560,
+      "h": 316
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "src": "/media/hinchads-albirrojos-tigo-paraguay/28.webp",
+    "w": 1400,
+    "h": 620
+   }
+  ],
+  "group": "pro",
+  "summary": {
+   "es": "Después de 16 años, Paraguay volvió al Mundial. Pero se jugaba lejos, con vuelos caros y miles de visas rechazadas: la hinchada no podía viajar. Para Tigo, la red que conecta a los paraguayos, creamos HinchADS: una campaña digital hecha exclusivamente para alentar a los jugadores. Grabamos el aliento de la hinchada, geolocalizamos los anuncios en el hotel de concentración de la Albirroja y pautamos la campaña en Google Ads, Meta Ads y TikTok Ads. Una campaña para una audiencia de exactamente 26 personas: 23 días al aire y el 100% de los jugadores impactados. Les devolvimos la localía.",
+   "en": "After 16 years, Paraguay is back at the World Cup. But it was being played far away, with expensive flights and thousands of rejected visas: the fans couldn't travel. For Tigo, the network that connects Paraguayans, we created HinchADS: a digital campaign made exclusively to cheer on the players. We recorded the fans' cheers, geotargeted the ads at the Albirroja's base hotel and ran the campaign on Google Ads, Meta Ads and TikTok Ads. A campaign for an audience of exactly 26 people: 23 days on air and 100% of the players reached. We gave them back their home advantage."
+  }
+ },
+ {
   "slug": "el-representante-del-hincha-pepsi",
   "client": "Pepsi",
   "title": "El Representante del Hincha",

@@ -1502,10 +1502,18 @@ html:not(.js) .footer-word span {
   font-weight: 400;
   line-height: 0.92;
   letter-spacing: -0.05em;
-  background: linear-gradient(90deg, var(--ink) 30%, #7d7d7d);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  /* Solid colour on purpose: a gradient clipped to the text inside an animated
+     line renders blank on iPhone Safari. */
+  color: var(--ink);
+}
+
+.project-summary {
+  max-width: 62ch;
+  margin: 0 0 clamp(28px, 4vw, 52px);
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--g-1);
 }
 
 .project-meta {

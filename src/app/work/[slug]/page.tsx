@@ -55,6 +55,11 @@ export default async function ProjectPage({ params }: { params: Params }) {
               <span>{project.title}</span>
             </span>
           </h1>
+          {project.summary && (
+            <p className="project-summary">
+              <T es={project.summary.es} en={project.summary.en} />
+            </p>
+          )}
           <dl className="project-meta">
             {project.client && (
               <div>

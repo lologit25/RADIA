@@ -44,6 +44,7 @@ export interface Project {
   awards: Award[];
   blocks: Block[];
   group: "pro" | "student";
+  summary?: { es: string; en: string };
 }
 
 export const projects = data as Project[];
@@ -69,6 +70,7 @@ export function pad(n: number): string {
 }
 
 const kindsEn: Record<string, string> = {
+  "Campaña digital": "Digital campaign",
   "Campaña integral": "Integrated campaign",
   "Film · Música": "Film · Music",
   Gráfica: "Print",
