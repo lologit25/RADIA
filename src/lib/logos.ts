@@ -14,7 +14,8 @@ export const logos: Record<string, Logo> = {
   "FIAT": { name: "FIAT", src: "/logos/fiat.webp", w: 317, h: 240, scale: 0.95 },
   "Tigo Paraguay": { name: "Tigo Paraguay", src: "/logos/tigo.webp", w: 334, h: 240, scale: 1.15 },
   Sarubbi: { name: "Sarubbi", src: "/logos/sarubbi.webp", w: 640, h: 308, scale: 1.1 },
+  Supermatch: { name: "Supermatch", src: "/logos/supermatch.webp", w: 652, h: 240, scale: 1.2 },
 };
 
 /** Brands shown in the marquee that have no project of their own. */
-export const extraBrands = ["Sarubbi"];
+export const extraBrands = ["Sarubbi", "Supermatch"];
