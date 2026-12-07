@@ -13,4 +13,8 @@ export const logos: Record<string, Logo> = {
   "INAVI": { name: "INAVI", src: "/logos/inavi.webp", w: 999, h: 240, scale: 1.0 },
   "FIAT": { name: "FIAT", src: "/logos/fiat.webp", w: 317, h: 240, scale: 0.95 },
   "Tigo Paraguay": { name: "Tigo Paraguay", src: "/logos/tigo.webp", w: 334, h: 240, scale: 1.15 },
+  Sarubbi: { name: "Sarubbi", src: "/logos/sarubbi.webp", w: 640, h: 308, scale: 1.1 },
 };
+
+/** Brands shown in the marquee that have no project of their own. */
+export const extraBrands = ["Sarubbi"];

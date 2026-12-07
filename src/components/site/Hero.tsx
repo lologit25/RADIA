@@ -1,10 +1,10 @@
 import Image from "next/image";
-import { logos } from "@/lib/logos";
+import { extraBrands, logos } from "@/lib/logos";
 import { clients, profile } from "@/lib/projects";
 import { T } from "./Bits";
 import { HeroFilm } from "./HeroFilm";
 
-const brands = clients.map((client) => logos[client]).filter(Boolean);
+const brands = [...clients, ...extraBrands].map((name) => logos[name]).filter(Boolean);
 
 export function Hero() {
   return (
